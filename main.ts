@@ -1,3 +1,5 @@
+// ETH tomorrow: sharpest price call — bounce to $1,420, invalid below $1,276.
+// Gate: /output/entry.txt must be UTF-8, 1-600 chars, not only whitespace.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
